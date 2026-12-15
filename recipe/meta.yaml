@@ -3,7 +3,7 @@
 
 package:
   name: r-shinytime
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ff41c8909ac0080cbcc56e80a7e9e1dec1f1a2a46c0c9a148d3c867b5dc27713
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
